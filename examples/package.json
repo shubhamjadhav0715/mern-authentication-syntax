@@ -1,0 +1,22 @@
+{
+  "name": "jwt-authentication-example",
+  "version": "1.0.0",
+  "description": "JWT Token Implementation Example for MERN Authentication",
+  "main": "jwt-example.js",
+  "scripts": {
+    "start": "node jwt-example.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "jwt",
+    "authentication",
+    "mern",
+    "token",
+    "example"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "jsonwebtoken": "^9.0.2"
+  }
+}
