@@ -710,4 +710,4 @@ Contributions are welcome! Please feel free to submit pull requests or open issu
 
 ---
 
-**Remember**: Security is not a feature, it's a requirement. Always prioritize security in your authentication implementation.
+**Remember**: Security is not a feature, it's a requirement. Always prioritize security in your authentication implementation
